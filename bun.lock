@@ -2,7 +2,7 @@
   "lockfileVersion": 1,
   "workspaces": {
     "": {
-      "name": "zany-zenith",
+      "name": "psyche-wiki",
       "dependencies": {
         "astro": "^7.5.4",
       },
