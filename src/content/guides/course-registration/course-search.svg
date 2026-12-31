@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="1120" height="560" role="img" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif">
+  <title>강의시간표 조회/신청 화면</title>
+  <desc>조건을 골라 조회하고, 잔여여석을 확인한 뒤 신청을 누른다.</desc>
+  <rect width="1120" height="560" rx="12" fill="#f1f5f9"/>
+  <rect x="0" y="0" width="232" height="560" rx="12" fill="#eef0f3" stroke="#eef0f3" stroke-width="1.5"/>
+  <rect x="232" y="0" width="888" height="560" rx="0" fill="#ffffff" stroke="#ffffff" stroke-width="1.5"/>
+  <rect x="12" y="12" width="69" height="40" rx="0" fill="#3f51a3" stroke="#3f51a3" stroke-width="1.5"/>
+  <text x="46" y="38" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">한글</text>
+  <rect x="81" y="12" width="69" height="40" rx="0" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="115" y="38" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">ENG</text>
+  <rect x="150" y="12" width="69" height="40" rx="0" fill="#9ca3af" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="184" y="38" font-size="16" fill="#fff" font-weight="400" text-anchor="middle">中文</text>
+  <text x="14" y="88" font-size="18" fill="#3f51a3" font-weight="700" text-anchor="start">수강신청</text>
+  <text x="206" y="88" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">−</text>
+  <text x="38" y="122" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">시스템 유의사항</text>
+  <text x="38" y="154" font-size="16.5" fill="#3f51a3" font-weight="700" text-anchor="start">수강신청</text>
+  <text x="38" y="186" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">장바구니</text>
+  <text x="38" y="218" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">강의시간표 조회</text>
+  <text x="38" y="250" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">개인시간표</text>
+  <text x="38" y="282" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">동일대체과목조회</text>
+  <text x="38" y="314" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">수강신청FAQ</text>
+  <text x="38" y="346" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">수강신청게시판</text>
+  <text x="38" y="378" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">시간표 변경내역</text>
+  <text x="38" y="410" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">수강신청확인원</text>
+  <text x="38" y="442" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">강좌별 잔여여석 조회</text>
+  <text x="38" y="474" font-size="16.5" fill="#4b5563" font-weight="400" text-anchor="start">선호 검색조건 관리</text>
+  <path d="M12 494H220" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="14" y="524" font-size="18" fill="#1f2937" font-weight="700" text-anchor="start">성적조회</text>
+  <text x="206" y="524" font-size="20" fill="#1f2937" font-weight="700" text-anchor="start">−</text>
+  <rect x="232" y="0" width="888" height="58" rx="0" fill="#dbe2ee" stroke="#dbe2ee" stroke-width="1.5"/>
+  <path d="M252 21h22M252 29h22M252 37h22" stroke="#1f2937" stroke-width="2"/>
+  <text x="290" y="36" font-size="18" fill="#3f51a3" font-weight="700" text-anchor="start">2027학년도 1학기</text>
+  <text x="522" y="35" font-size="15" fill="#1f2937" font-weight="400" text-anchor="start">이름(학번)</text>
+  <text x="604" y="35" font-size="15" fill="#4b5563" font-weight="400" text-anchor="start">| 학년 1</text>
+  <text x="672" y="35" font-size="15" fill="#1f2937" font-weight="700" text-anchor="start">제한학점</text>
+  <text x="734" y="35" font-size="16" fill="#dc2626" font-weight="700" text-anchor="start">19</text>
+  <text x="757" y="35" font-size="14" fill="#4b5563" font-weight="400" text-anchor="start">(기본: 19 / 이월: 0)</text>
+  <rect x="892" y="12" width="58" height="34" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="921" y="35" font-size="15" fill="#dc2626" font-weight="400" text-anchor="middle">29:58</text>
+  <rect x="950" y="12" width="72" height="34" rx="2" fill="#f3f4f6" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="986" y="35" font-size="14" fill="#1f2937" font-weight="400" text-anchor="middle">연장하기</text>
+  <rect x="1028" y="12" width="80" height="34" rx="2" fill="#1e2a4a" stroke="#1e2a4a" stroke-width="1.5"/>
+  <text x="1068" y="35" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">로그아웃</text>
+  <rect x="256" y="78" width="212" height="46" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="362.0" y="107" font-size="17" fill="#4b5563" font-weight="400" text-anchor="middle">수강신청 안내</text>
+  <rect x="468" y="78" width="212" height="46" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="574.0" y="107" font-size="17" fill="#4b5563" font-weight="400" text-anchor="middle">장바구니 목록</text>
+  <rect x="680" y="78" width="212" height="46" rx="0" fill="#3f51a3" stroke="#3f51a3" stroke-width="1.5"/>
+  <text x="786.0" y="107" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">강의시간표 조회/신청</text>
+  <rect x="892" y="78" width="212" height="46" rx="0" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="998.0" y="107" font-size="17" fill="#4b5563" font-weight="400" text-anchor="middle">수강신청내역(취소)</text>
+  <path d="M256 124H1104" stroke="#3f51a3" stroke-width="2"/>
+  <rect x="256" y="142" width="848" height="104" rx="0" fill="#f3f4f6" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="310" y="177" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">과정</text>
+  <rect x="318" y="154" width="84" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="327" y="177.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start">학부</text>
+  <path d="M384 168.0l5 6 5-6z" fill="#4b5563"/>
+  <text x="578" y="177" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">대학(원)/교양/연계/융합</text>
+  <rect x="586" y="154" width="140" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="595" y="177.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start">사회과학대학</text>
+  <path d="M708 168.0l5 6 5-6z" fill="#4b5563"/>
+  <text x="798" y="177" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">교과목명</text>
+  <rect x="806" y="154" width="282" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="815" y="177.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start"></text>
+  <text x="310" y="223" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">캠퍼스</text>
+  <rect x="318" y="200" width="84" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="327" y="223.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start">서울</text>
+  <path d="M384 214.0l5 6 5-6z" fill="#4b5563"/>
+  <text x="578" y="223" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">학부(과)/전공/영역</text>
+  <rect x="586" y="200" width="140" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="595" y="223.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start">심리학과</text>
+  <path d="M708 214.0l5 6 5-6z" fill="#4b5563"/>
+  <text x="798" y="223" font-size="15" fill="#1f2937" font-weight="400" text-anchor="end">요일/교시</text>
+  <rect x="806" y="200" width="96" height="34" rx="0" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/>
+  <text x="815" y="223.0" font-size="15.5" fill="#1f2937" font-weight="400" text-anchor="start">전체</text>
+  <path d="M884 214.0l5 6 5-6z" fill="#4b5563"/>
+  <rect x="920" y="200" width="84" height="34" rx="2" fill="#1e2a4a" stroke="#1e2a4a" stroke-width="1.5"/>
+  <text x="962" y="223" font-size="16" fill="#fff" font-weight="700" text-anchor="middle">조회</text>
+  <rect x="1012" y="200" width="76" height="34" rx="2" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1050" y="223" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">초기화</text>
+  <rect x="256" y="266" width="848" height="50" rx="0" fill="#e5eaf1" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="293.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">신청</text>
+  <text x="373.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">개설학과</text>
+  <text x="440.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">학년</text>
+  <text x="492.0" y="287.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">이수</text>
+  <text x="492.0" y="305.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">구분</text>
+  <text x="565.0" y="287.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">과목번호</text>
+  <text x="565.0" y="305.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">-분반</text>
+  <text x="668.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">과목명</text>
+  <text x="750.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">학점</text>
+  <text x="835.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">강의시간</text>
+  <text x="922.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">자자</text>
+  <text x="974.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">자타</text>
+  <text x="1026.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">타부</text>
+  <text x="1078.0" y="296.5" font-size="15" fill="#1f2937" font-weight="700" text-anchor="middle">복연</text>
+  <text x="373.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">심리학과</text>
+  <text x="440.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">1</text>
+  <text x="492.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공</text>
+  <text x="565.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">00001-01</text>
+  <text x="668.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공 과목 A</text>
+  <text x="750.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">3</text>
+  <text x="835.0" y="356.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">월·수 10:30</text>
+  <path d="M256 384H1104" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="373.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">심리학과</text>
+  <text x="440.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">1</text>
+  <text x="492.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공</text>
+  <text x="565.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">00002-01</text>
+  <text x="668.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공 과목 B</text>
+  <text x="750.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">3</text>
+  <text x="835.0" y="424.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">화·목 13:30</text>
+  <path d="M256 452H1104" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="373.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">심리학과</text>
+  <text x="440.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">2</text>
+  <text x="492.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공</text>
+  <text x="565.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">00003-01</text>
+  <text x="668.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">전공 과목 C</text>
+  <text x="750.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">3</text>
+  <text x="835.0" y="492.0" font-size="15" fill="#1f2937" font-weight="400" text-anchor="middle">금 09:00</text>
+  <path d="M256 520H1104" stroke="#cbd5e1" stroke-width="1.5"/>
+  <path d="M330 266V520" stroke="#cbd5e1"/>
+  <path d="M416 266V520" stroke="#cbd5e1"/>
+  <path d="M464 266V520" stroke="#cbd5e1"/>
+  <path d="M520 266V520" stroke="#cbd5e1"/>
+  <path d="M610 266V520" stroke="#cbd5e1"/>
+  <path d="M726 266V520" stroke="#cbd5e1"/>
+  <path d="M774 266V520" stroke="#cbd5e1"/>
+  <path d="M896 266V520" stroke="#cbd5e1"/>
+  <path d="M948 266V520" stroke="#cbd5e1"/>
+  <path d="M1000 266V520" stroke="#cbd5e1"/>
+  <path d="M1052 266V520" stroke="#cbd5e1"/>
+  <rect x="267" y="333" width="52" height="34" rx="5" fill="#3f51a3" stroke="#3f51a3" stroke-width="1.5"/>
+  <text x="293.0" y="356.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">신청</text>
+  <text x="922.0" y="346" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">12</text>
+  <text x="922.0" y="368" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(40)</text>
+  <text x="974.0" y="346" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">5</text>
+  <text x="974.0" y="368" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(10)</text>
+  <text x="1026.0" y="346" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">3</text>
+  <text x="1026.0" y="368" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <text x="1078.0" y="346" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+  <text x="1078.0" y="368" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <rect x="267" y="401" width="52" height="34" rx="5" fill="#3f51a3" stroke="#3f51a3" stroke-width="1.5"/>
+  <text x="293.0" y="424.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">신청</text>
+  <text x="922.0" y="414" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">0</text>
+  <text x="922.0" y="436" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(40)</text>
+  <text x="974.0" y="414" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">4</text>
+  <text x="974.0" y="436" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(10)</text>
+  <text x="1026.0" y="414" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">1</text>
+  <text x="1026.0" y="436" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <text x="1078.0" y="414" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">2</text>
+  <text x="1078.0" y="436" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <rect x="267" y="469" width="52" height="34" rx="5" fill="#3f51a3" stroke="#3f51a3" stroke-width="1.5"/>
+  <text x="293.0" y="492.0" font-size="17" fill="#fff" font-weight="700" text-anchor="middle">신청</text>
+  <text x="922.0" y="482" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">8</text>
+  <text x="922.0" y="504" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(10)</text>
+  <text x="974.0" y="482" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">20</text>
+  <text x="974.0" y="504" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(40)</text>
+  <text x="1026.0" y="482" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">5</text>
+  <text x="1026.0" y="504" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <text x="1078.0" y="482" font-size="16.5" fill="#1f2937" font-weight="700" text-anchor="middle">4</text>
+  <text x="1078.0" y="504" font-size="15" fill="#4b5563" font-weight="400" text-anchor="middle">(5)</text>
+  <rect x="22" y="132" width="186" height="32" rx="8" fill="none" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="17" cy="148" r="15" fill="#d9480f" stroke="#fff" stroke-width="2.5"/><text x="17" y="154" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <rect x="680" y="78" width="212" height="46" rx="8" fill="none" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="680" cy="78" r="15" fill="#d9480f" stroke="#fff" stroke-width="2.5"/><text x="680" y="84" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <rect x="256" y="142" width="848" height="104" rx="8" fill="none" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="256" cy="142" r="15" fill="#d9480f" stroke="#fff" stroke-width="2.5"/><text x="256" y="148" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <rect x="896" y="266" width="208" height="254" rx="8" fill="none" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="896" cy="266" r="15" fill="#d9480f" stroke="#fff" stroke-width="2.5"/><text x="896" y="272" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <rect x="261" y="327" width="64" height="46" rx="8" fill="none" stroke="#d9480f" stroke-width="3.5"/>
+  <circle cx="261" cy="327" r="15" fill="#d9480f" stroke="#fff" stroke-width="2.5"/><text x="261" y="333" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+</svg>
