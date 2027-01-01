@@ -1,3 +1,20 @@
+---
+interface Props {
+	title?: string;
+	description?: string;
+}
+
+const siteName = '싸이키 위키';
+const { title, description = '중앙대학교 심리학과 학생을 위한 학과 안내 서비스' } = Astro.props;
+
+// 각 페이지가 생기기 전까지는 홈의 해당 구역으로 이동한다.
+const menu = [
+	{ label: '해야할 일', href: '/#todo' },
+	{ label: '새내기 행사', href: '/#events' },
+	{ label: '질문별 문의처', href: '/#contacts' },
+];
+---
+
 <!doctype html>
 <html lang="ko-KR">
 	<head>
@@ -5,19 +22,179 @@
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="icon" href="/favicon.ico" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			rel="stylesheet"
+			href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap"
+		/>
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<meta name="description" content={description} />
+		<title>{title ? `${title} | ${siteName}` : siteName}</title>
 	</head>
 	<body>
-		<slot />
+		<header class="site-header">
+			<div class="container">
+				<a class="site-name" href="/">{siteName}</a>
+				<nav aria-label="주 메뉴">
+					{menu.map(({ label, href }) => <a href={href}>{label}</a>)}
+				</nav>
+			</div>
+		</header>
+		<main>
+			<slot />
+		</main>
+		<footer class="site-footer">
+			<div class="container">
+				<span>틀린 정보를 발견했다면 알려 주세요.</span>
+				<a href="mailto:psygloo@gmail.com">psygloo@gmail.com</a>
+			</div>
+		</footer>
 	</body>
 </html>
 
-<style>
-	html,
+<style is:global>
+	:root {
+		--color-text: #1c1f23;
+		--color-muted: #59616d;
+		--color-border: #c9ced6;
+		--color-surface: #f1f3f5;
+		--color-placeholder: #e3e7ec;
+		--color-link: #1f4fd8;
+		--color-link-hover: #163a9e;
+	}
+
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
 	body {
+		display: flex;
+		flex-direction: column;
+		min-height: 100vh;
 		margin: 0;
+		background: #fff;
+		color: var(--color-text);
+		font-family:
+			'Noto Sans KR', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Malgun Gothic',
+			sans-serif;
+		font-size: 0.9375rem;
+		line-height: 1.6;
+		word-break: keep-all;
+		overflow-wrap: break-word;
+	}
+
+	main {
+		flex-grow: 1;
+	}
+
+	a {
+		color: var(--color-link);
+	}
+
+	a:hover {
+		color: var(--color-link-hover);
+	}
+
+	.container {
 		width: 100%;
-		height: 100%;
+		max-width: 1080px;
+		margin: 0 auto;
+		padding-inline: 20px;
+	}
+
+	@media (min-width: 768px) {
+		body {
+			font-size: 1rem;
+		}
+
+		.container {
+			padding-inline: 24px;
+		}
+	}
+</style>
+
+<style>
+	.site-header {
+		border-bottom: 1px solid var(--color-border);
+	}
+
+	.site-header .container {
+		padding-inline: 0;
+	}
+
+	.site-name {
+		display: flex;
+		align-items: center;
+		height: 56px;
+		padding: 0 20px;
+		color: var(--color-text);
+		font-size: 1.125rem;
+		font-weight: 700;
+		text-decoration: none;
+	}
+
+	nav {
+		display: grid;
+		grid-template-columns: repeat(3, minmax(0, 1fr));
+	}
+
+	nav a {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		min-height: 48px;
+		color: var(--color-muted);
+		font-weight: 500;
+		text-decoration: none;
+	}
+
+	nav a:hover {
+		color: var(--color-text);
+	}
+
+	.site-footer {
+		background: var(--color-surface);
+		color: var(--color-muted);
+		font-size: 0.875rem;
+	}
+
+	.site-footer .container {
+		display: flex;
+		flex-direction: column;
+		align-items: flex-start;
+		gap: 4px;
+		padding-block: 24px;
+	}
+
+	@media (min-width: 768px) {
+		.site-header .container {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			padding: 14px 24px;
+		}
+
+		.site-name {
+			height: 44px;
+			padding: 0;
+			font-size: 1.25rem;
+		}
+
+		nav {
+			display: flex;
+			gap: 32px;
+		}
+
+		nav a {
+			min-height: 44px;
+		}
+
+		.site-footer .container {
+			flex-direction: row;
+			padding-block: 28px;
+		}
 	}
 </style>
