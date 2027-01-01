@@ -50,21 +50,24 @@
 └── tsconfig.json
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+폴더 구조에 대한 자세한 설명은 [Astro 공식 문서](https://docs.astro.build/en/basics/project-structure/)에서 볼 수 있습니다.
 
 ## 🧞 Commands
 
-All commands are run from the root of the project, from a terminal:
+모든 명령어는 프로젝트 최상위 폴더에서 실행합니다.
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `bun install`             | Installs dependencies                            |
-| `bun dev`             | Starts local dev server at `localhost:4321`      |
-| `bun build`           | Build your production site to `./dist/`          |
-| `bun preview`         | Preview your build locally, before deploying     |
-| `bun astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `bun astro -- --help` | Get help using the Astro CLI                     |
+| 명령어 | 하는 일 |
+| --- | --- |
+| `bun install` | 패키지 설치 |
+| `bun run dev` | 개발 서버 실행 (`localhost:4321`) |
+| `bun run check` | 타입 검사 |
+| `bun run build` | 배포용 사이트를 `./dist/`에 빌드 |
+| `bun run preview` | 빌드한 사이트를 배포 전에 미리 보기 |
+| `bun run astro --help` | Astro CLI 도움말 보기 |
 
-## 👀 Want to learn more?
+## 👀 Docs
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+- [안내 글 작성 가이드](docs/content-guide.md)
+- [커밋 컨벤션](docs/commit-convention.md)
+- [브랜치 규칙](docs/branch-convention.md)
+- [Astro 공식 문서](https://docs.astro.build)
